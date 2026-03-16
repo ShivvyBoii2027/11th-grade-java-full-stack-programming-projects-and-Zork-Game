@@ -1,0 +1,61 @@
+# Locations CSV File - 5 Levels
+# Format: x,y,z,name,clue,canNorth,canSouth,canEast,canWest,canUp,canDown,canNE,canNW,canSE,canSW,hasEnemy
+# Level 0: Elf Workshop (Ground Floor)
+2,2,0,Elf Workshop Center,You are in the bustling center of Santa's Workshop. Toy-making machines hum all around you.,true,true,true,true,true,false,true,true,true,true,false
+1,2,0,Toy Assembly Line,Conveyor belts carry half-finished toys. The smell of fresh paint fills the air.,true,true,true,true,false,false,false,false,false,false,true
+2,3,0,Wrapping Station,Mountains of colorful wrapping paper and ribbons. Perfectly wrapped gifts wait for delivery.,true,true,true,true,false,false,false,false,false,false,false
+3,2,0,Toy Testing Area,Newly made toys are being tested for quality. Some squeak, others flash with lights.,true,true,true,true,false,false,false,false,false,false,false
+2,1,0,Sleigh Garage,Santa's sleigh is being repaired here. Reindeer feed sits in the corner.,true,true,true,true,false,false,false,false,false,false,false
+1,1,0,Elf Dormitory,Tiny beds line the walls. A fireplace crackles warmly in the corner.,true,true,true,true,false,false,false,false,false,false,false
+3,3,0,Storage Room,Shelves are packed with finished toys ready for Christmas Eve.,true,true,true,true,false,false,false,false,false,false,false
+0,2,0,Workshop Entrance,Frosty air blows in from outside. A sign reads "Santa's Workshop - Employees Only",true,true,true,true,false,false,false,false,false,false,true
+2,0,0,Magic Portal Room,A shimmering portal glows in the center of the room. It leads to Christmas Village.,true,true,true,true,true,false,false,false,false,false,false
+4,2,0,Naughty List Office,This is where the naughty list is compiled. It feels colder here.,true,true,true,true,false,false,false,false,false,false,true
+
+# Level 1: Christmas Village (Town Square)
+2,2,1,Christmas Tree Square,A giant Christmas tree stands decorated in the village center. Carolers sing nearby.,true,true,true,true,true,true,true,true,true,true,false
+1,2,1,Bakery,The smell of fresh gingerbread and cookies makes your mouth water. A cookie jar sits on the counter.,true,true,true,true,false,false,false,false,false,false,false
+2,3,1,Village Market,Stalls sell Christmas decorations and treats. A vendor offers hot cocoa.,true,true,true,true,false,false,false,false,false,false,false
+3,2,1,Santa's House,A cozy red house with white trim. Smoke rises from the chimney.,true,true,true,true,false,false,false,false,false,false,false
+2,1,1,Toy Store,Shelves are packed with every toy imaginable. A "Coming Soon" sign hangs on the wall.,true,true,true,true,false,false,false,false,false,false,false
+1,1,1,Post Office,Letters to Santa fill every mailbox. The postmaster elf looks overwhelmed.,true,true,true,true,false,false,false,false,false,false,false
+3,3,1,Candy Cane Forest,Giant candy canes grow like trees. The air smells sweet.,true,true,true,true,false,false,false,false,false,false,true
+0,2,1,Village Gate,A wooden arch decorated with holly marks the village entrance.,true,true,true,true,false,false,false,false,false,false,true
+2,0,1,Santa's Closet,This is where Santa keeps his spare suits. One red suit hangs prominently.,true,true,true,true,true,true,false,false,false,false,false
+4,2,1,Library of Carols,Ancient songbooks fill the shelves. Some glow with magical energy.,true,true,true,true,false,false,false,false,false,false,false
+
+# Level 2: Reindeer Stables (Sky Level)
+2,2,2,Reindeer Stable,The smell of hay and reindeer fills the air. Prancer and Dancer nuzzle you.,true,true,true,true,true,true,true,true,true,true,false
+1,2,2,Hay Storage,Fresh hay is piled high. A ladder leads to the loft.,true,true,true,true,false,false,false,false,false,false,false
+2,3,2,Tack Room,Harnesses and reins hang on the walls. Everything is polished and ready.,true,true,true,true,false,false,false,false,false,false,false
+3,2,2,Flight Training Area,Obstacle courses for practicing Christmas Eve flights.,true,true,true,true,false,false,false,false,false,false,false
+2,1,2,Reindeer Snack Bar,Carrots, oats, and magical reindeer food.,true,true,true,true,false,false,false,false,false,false,false
+1,1,2,Veterinary Station,Medical supplies for reindeer care.,true,true,true,true,false,false,false,false,false,false,false
+3,3,2,Northern Lights Viewing Deck,The aurora borealis dances across the sky.,true,true,true,true,false,false,false,false,false,false,false
+0,2,2,Sky Bridge,A bridge made of clouds connects to other sky buildings.,true,true,true,true,false,false,false,false,false,false,true
+2,0,2,Magic Saddle Room,Special flying saddles with enchantments.,true,true,true,true,true,true,false,false,false,false,false
+4,2,2,Weather Control Room,Devices that control snow and clear skies.,true,true,true,true,false,false,false,false,false,false,true
+
+# Level 3: Cloud Kingdom (Upper Sky)
+2,2,3,Cloud Palace Entrance,You stand before a palace made of clouds. It shimmers with rainbow light.,true,true,true,true,true,true,true,true,true,true,false
+1,2,3,Cumulus Lounge,Soft cloud furniture drifts gently. Snow fairies play here.,true,true,true,true,false,false,false,false,false,false,false
+2,3,3,Rainbow Bridge,A bridge of solid light connects to other cloud structures.,true,true,true,true,false,false,false,false,false,false,false
+3,2,3,Star Forge,Stars are being crafted here. The heat is intense.,true,true,true,true,false,false,false,false,false,false,true
+2,1,3,Snowflake Design Studio,Intricate snowflakes are designed here. Each is unique.,true,true,true,true,false,false,false,false,false,false,false
+1,1,3,Wind Control Chamber,Gusts of wind are directed here for Christmas deliveries.,true,true,true,true,false,false,false,false,false,false,true
+3,3,3,Angel Choir Loft,Heavenly music fills the air. The acoustics are perfect.,true,true,true,true,false,false,false,false,false,false,false
+0,2,3,Cloud Gardens,Floating gardens with magical winter plants.,true,true,true,true,false,false,false,false,false,false,false
+2,0,3,Dream Weaving Room,Christmas dreams are woven here for sleeping children.,true,true,true,true,true,true,false,false,false,false,false
+4,2,3,Ice Crystal Observatory,Telescopes for watching the world below.,true,true,true,true,false,false,false,false,false,false,false
+
+# Level 4: Grinch's Mountain Peak (Final Level)
+2,2,4,Grinch's Lair Entrance,A cold wind howls through the mountain pass. The path ahead looks treacherous.,true,true,true,true,false,true,true,true,true,true,true
+1,2,4,Icy Cavern,Stalactites of ice hang from the ceiling. Your breath forms clouds in the air.,true,true,true,true,false,false,false,false,false,false,true
+2,3,4,Stolen Gifts Cave,Mounds of stolen presents fill the cavern. Wrapping paper is torn everywhere.,true,true,true,true,false,false,false,false,false,false,false
+3,2,4,Weapon Storage,Crates marked "Danger: Christmas Spirit" contain special weapons.,true,true,true,true,false,false,false,false,false,false,false
+2,1,4,Thin Ice Bridge,A dangerous bridge over a deep crevasse. The ice cracks under your weight.,true,true,true,true,false,false,false,false,false,false,false
+1,1,4,Snow Monster Den,Giant snowballs and evidence of snow monsters litter the area.,true,true,true,true,false,false,false,false,false,false,true
+3,3,4,Abandoned Workshop,Rusted toy-making tools are scattered about. The Grinch has been busy.,true,true,true,true,false,false,false,false,false,false,false
+0,2,4,Mountain Peak,You can see the entire North Pole from here. The air is thin and cold.,true,true,true,true,false,false,false,false,false,false,false
+2,0,4,Grinch's Throne Room,The Grinch awaits on his icy throne. Christmas is about to be saved... or stolen! ,true,true,true,true,false,false,false,false,false,false,true
+4,2,4,Frozen Lake,A lake frozen solid. Strange shapes move beneath the ice.,true,true,true,true,false,false,false,false,false,false,true

@@ -1,0 +1,76 @@
+# Items CSV File - 5 Levels
+# Format: id,name,description,type,power,x,y,z,onGround
+
+# ========== LEVEL 0: ELF WORKSHOP ==========
+toy_list,Toy List,Santa's official list of toys to be delivered,GIFT,0,2,1,0,true
+golden_bell,Golden Bell,Rings with pure Christmas spirit when shaken,GIFT,0,3,2,0,true
+wrapping_paper,Wrapping Paper,Roll of magical wrapping paper that never runs out,GIFT,0,2,3,0,true
+rusty_key,Rusty Key,Old key that might unlock something,KEY,0,0,4,0,true
+hot_cocoa,Hot Cocoa,Warm chocolate drink (restores 20 HP),DRINK,20,1,3,0,true
+elf_hat,Elf Hat,Green pointy hat with a bell,USABLE,0,1,1,0,true
+sleigh_part,Sleigh Part,Heavy piece of Santa's sleigh,GIFT,0,4,0,0,true
+workshop_manual,Workshop Manual,Instructions for toy making,USABLE,5,3,3,0,true
+toy_hammer,Toy Hammer,Small hammer for toy assembly,WEAPON,4,2,2,0,true
+gingerbread_cookie,Gingerbread Cookie,Tasty treat (restores 15 HP),FOOD,15,1,2,0,true
+
+# ========== LEVEL 1: CHRISTMAS VILLAGE ==========
+santa_suit,Santa Suit,Complete Santa outfit with coat pants belt and boots,SANTA_SUIT,0,2,0,1,true
+gingerbread_man,Gingerbread Man,Tasty Christmas treat (restores 25 HP),FOOD,25,2,3,1,true
+villager_letter,Letter to Santa,A child's heartfelt letter to Santa,GIFT,0,1,1,1,true
+caroler_music,Caroler Sheet Music,Christmas carols that boost morale,USABLE,10,2,2,1,true
+ornament,Shiny Ornament,Glass ornament that reflects light beautifully,GIFT,0,3,3,1,true
+candy_cane,Candy Cane,Peppermint striped candy (restores 10 HP),FOOD,10,3,3,1,true
+village_key,Village Key,Ornate key to important village buildings,KEY,0,0,2,1,true
+hot_chocolate,Hot Chocolate,Rich chocolate drink (restores 30 HP),DRINK,30,1,2,1,true
+festive_scarf,Festive Scarf,Warm woolen scarf with snowflake pattern,USABLE,0,3,2,1,true
+
+# ========== LEVEL 2: REINDEER STABLES ==========
+reindeer_bell,Reindeer Bell,Bell that calls flying reindeer,USABLE,15,2,2,2,true
+flying_carrots,Flying Carrots,Magic carrots for reindeer (restores 25 HP),FOOD,25,2,1,2,true
+cloud_saddle,Cloud Saddle,Saddle made of soft clouds,USABLE,0,2,0,2,true
+northern_light,Northern Light Shard,Fragment of the aurora borealis,GIFT,0,3,3,2,true
+weather_key,Weather Key,Key to the weather control room,KEY,0,4,2,2,true
+reindeer_antler,Reindeer Antler,Ancient antler with magical properties,WEAPON,6,1,2,2,true
+snow_tea,Snow Tea,Warm herbal tea (restores 20 HP),DRINK,20,1,1,2,true
+flight_manual,Flight Manual,Instructions for Christmas Eve flight,USABLE,8,3,2,2,true
+frost_cookie,Frost Cookie,Cookie with icy frosting (restores 15 HP),FOOD,15,2,3,2,true
+sky_map,Sky Map,Map of Christmas flight routes,USABLE,0,0,2,2,true
+
+# ========== LEVEL 3: CLOUD KINGDOM ==========
+cloud_crystal,Cloud Crystal,Shimmering crystal that never melts,GIFT,0,2,2,3,true
+star_fragment,Star Fragment,Piece of a fallen star,USABLE,20,3,2,3,true
+angel_feather,Angel Feather,Feather from a Christmas angel,GIFT,0,2,3,3,true
+dream_catcher,Dream Catcher,Catches and stores good dreams,USABLE,12,2,0,3,true
+rainbow_key,Rainbow Key,Key that shines with all colors,KEY,0,3,3,3,true
+snowflake_design,Snowflake Design,Blueprint for perfect snowflakes,USABLE,0,2,1,3,true
+heavenly_cocoa,Heavenly Cocoa,Divine hot cocoa (restores 40 HP),DRINK,40,1,2,3,true
+wind_chime,Wind Chime,Chimes that control gentle breezes,WEAPON,7,4,2,3,true
+cloud_cookie,Cloud Cookie,Light and fluffy cookie (restores 20 HP),FOOD,20,2,2,3,true
+observatory_lens,Observatory Lens,Magnifies distant objects,USABLE,0,4,2,3,true
+
+# ========== LEVEL 4: GRINCH'S MOUNTAIN ==========
+# Final Battle Weapons
+candy_cane_sword,Candy Cane Sword,Enchanted candy cane that's sharp as a blade,COMBAT_ITEM,8,2,2,4,true
+present_bomb,Present Bomb,Gift-wrapped explosive that detonates on impact,COMBAT_ITEM,10,2,2,4,true
+sleigh_blaster,Sleigh Blaster,Miniature sleigh that shoots magical snowballs,COMBAT_ITEM,12,2,2,4,true
+ornament_shield,Ornament Shield,Shiny unbreakable ornament that blocks attacks,COMBAT_ITEM,5,2,2,4,true
+icicle_spear,Icicle Spear,Sharp spear made of enchanted ice,COMBAT_ITEM,7,1,2,4,true
+snowball_launcher,Snowball Launcher,Device that launches packed snowballs,COMBAT_ITEM,9,3,2,4,true
+christmas_lights,Christmas Lights,Garland of lights that can entangle enemies,COMBAT_ITEM,6,2,1,4,true
+mistletoe_dagger,Mistletoe Dagger,Small dagger with mistletoe berries on the hilt,COMBAT_ITEM,8,2,3,4,true
+healing_cocoa,Healing Hot Cocoa,Special cocoa that restores 40 HP during battle,DRINK,40,2,2,4,true
+magic_cookie,Magic Cookie,Cookie with healing magic (restores 30 HP),FOOD,30,2,2,4,true
+mountain_key,Mountain Key,Key found on the mountain peak,KEY,0,0,2,4,true
+grinch_hair,Grinch Hair,Green fur from the Grinch's coat,GIFT,0,2,0,4,true
+frozen_tear,Frozen Tear,Tear frozen in ice - perhaps from the Grinch,USABLE,25,4,2,4,true
+
+# ========== CHEST CONTENTS ==========
+# These items start in chests and are placed when chests are opened
+chest_santa_hat,Santa's Formal Hat,Official hat for special deliveries,GIFT,0,-1,-1,-1,false
+chest_golden_toy,Golden Toy Train,Very rare and valuable toy,GIFT,0,-1,-1,-1,false
+chest_magic_globe,Magic Snow Globe,Shows locations of good children,USABLE,15,-1,-1,-1,false
+chest_special_key,Special Workshop Key,Opens restricted areas in the workshop,KEY,0,-1,-1,-1,false
+chest_reindeer_charm,Reindeer Luck Charm,Brings good fortune to flights,USABLE,10,-1,-1,-1,false
+chest_cloud_whistle,Cloud Whistle,Whistle that summons cloud creatures,USABLE,12,-1,-1,-1,false
+chest_star_dust,Star Dust,Powdered starlight for magic,USABLE,20,-1,-1,-1,false
+chest_grinch_map,Grinch's Lair Map,Map showing secret passages in the mountain,USABLE,0,-1,-1,-1,false
